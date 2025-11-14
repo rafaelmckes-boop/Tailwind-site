@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="nl">
+
+<head class="bg-gray-900">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>YouTube - Voorpagina</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-900 text-gray-900 ">
+    <!-- Header/ bovekant youtube website blablablabla -->
+    <header class="sticky top-0 z-40 bg-gray-800/80 backdrop-blur-md border-b border-gray-800 opacity-90">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center gap-4">
+                    <a href="#" class="flex items-center gap-2">
+                        <div class="flex items-center">
+                            <img src="ytlogo.png" alt="YouTube Logo" width="50">
+                            <svg viewBox="0 0 24 24" class="w-5 h-5 text-white" fill="currentColor"
+                                xmlns="http://www.w3.org/2000/svg">
+                            </svg>
+                        </div>
+                        <span class="font-semibold text-lg text-white">RaffoxyTube</span>
+                    </a>
+                </div>
+
+                <div class="flex-1 px-4 max-w-2xl flex items-center gap-3">
+                    <form class="relative flex-1">
+                        <input type="text" placeholder="Zoeken"
+                            class="w-full pl-4 py-2 border rounded-full bg-gray-900 border-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500" />
+                        <button
+                            class="absolute right-1 top-1 bottom-1 px-4 rounded-full bg-gray-600 text-white font-medium">🔎</button>
+                    </form>
+                    <button class="p-2 rounded-full bg-gray-700 hover:bg-gray-600 text-white">
+                        <svg xmlns="http://www.w3.org/2000/svg" stroke-width="1.5" stroke="white" class="w-6 h-6">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M12 1.5a3 3 0 00-3 3v8.25a3 3 0 006 0V4.5a3 3 0 00-3-3zM6.75 10.5a5.25 5.25 0 0010.5 0M12 18.75v3.75m-3.75 0h7.5" />
+                        </svg>
+                    </button>
+                </div>
+
+
+                <div class="flex items-center gap-4 relative">
+                    <button class="p-2 rounded-full hover:bg-gray-200">
+                    </button>
+                    <button
+                        class="bg-gray-700 hover:bg-gray-500 text-white font-bold py-2 px-4 rounded focus:outline-none">
+                        + Maken
+                    </button>
+
+
+                    <!-- Account dropdown icoon :) -->
+                    <div class="relative">
+                        <div class="flex justify-end items-center space-x-4 p-4">
+                            <button id="notif" class="focus:outline-none">
+                                <img src="bel.png" alt="Notificaties" class="w-10 h-10 rounded-full" />
+                            </button>
+                            <button id="accountButton" class="focus:outline-none">
+                                <img src="acco.png" alt="Account" class="w-10 h-10 rounded-full bg-gray-200" />
+                            </button>
+                        </div>
+
+                        <div id="accountMenu"
+                            class="hidden absolute right-0 mt-2 w-56 bg-gray-600 border border-gray-700 rounded-lg shadow-lg p-3">
+                            <div class="flex items-center gap-3 px-2 py-2 border-b border-gray-500">
+                                <img src="acco.png" alt="Account" class="w-10 h-10 rounded-full bg-gray-200">
+                                <div>
+                                    <p class="text-white font-medium">Raffoxygames</p>
+                                    <p class="text-gray-300 text-sm">@raffoxygames1787</p>
+                                </div>
+                            </div>
+                            <a href="https://www.youtube.com/@raffoxygames1787" class="block px-4 py-2 text-blue-500">Je
+                                kanaal bekijken</a>
+                            <hr class="my-1 border-gray-500" />
+                            <a href="#" class="block px-4 py-2 text-white hover:bg-gray-700">Google-account</a>
+                            <a href="#" class="block px-4 py-2 text-white hover:bg-gray-700">Ander account ></a>
+                            <a href="uitgelogd.html" class="block px-4 py-2 text-red-600 hover:bg-gray-700">Uitloggen
+                                ></a>
+                            <hr class="my-1 border-gray-500" />
+                            <a href="#" class="block px-4 py-2 text-white hover:bg-gray-700">YouTube Studio</a>
+                            <a href="#" class="block px-4 py-2 text-white hover:bg-gray-700">Aankopen en
+                                lidmaatschappen</a>
+                            <hr class="my-1 border-gray-500" />
+                            <a href="#" class="block px-4 py-2 text-white hover:bg-gray-700">Je gegevens in YouTube</a>
+                            <a href="#" class="block px-4 py-2 text-white hover:bg-gray-700">Weergave: Donker ></a>
+                            <a href="#" class="block px-4 py-2 text-white hover:bg-gray-700">Taal: Nederlands ></a>
+                            <a href="#" class="block px-4 py-2 text-white hover:bg-gray-700">Beperkte modus: uit ></a>
+                            <a href="#" class="block px-4 py-2 text-white hover:bg-gray-700">Locatie: Nederland ></a>
+                            <a href="#" class="block px-4 py-2 text-white hover:bg-gray-700">Sneltoets</a>
+                            <hr class="my-1 border-gray-500" />
+                            <a href="#" class="block px-4 py-2 text-white hover:bg-gray-700">Instellingen</a>
+                            <hr class="my-1 border-gray-500" />
+                            <a href="#" class="block px-4 py-2 text-white hover:bg-gray-700">Hulp</a>
+                            <a href="#" class="block px-4 py-2 text-white hover:bg-gray-700">Feedback sturen</a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="flex gap-6">
+      <aside class="w-64 hidden lg:block">
+        <nav class="space-y-2 text-white">
+          <a href="#" class="flex items-center gap-3 px-3 py-2 rounded hover:bg-gray-100">🏠 Home</a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2 rounded hover:bg-gray-100">🎬 Shorts</a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2 rounded hover:bg-gray-100">📺 Abonnementen</a>
+          <hr class="my-3" />
+          <a href="#" class="flex items-center gap-3 px-3 py-2 rounded hover:bg-gray-100">📜 Geschiedenis</a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2 rounded hover:bg-gray-100">🎶 Playlists</a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2 rounded hover:bg-gray-100">🎥 Je video's</a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2 rounded hover:bg-gray-100">🕒 Later bekijken</a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2 rounded hover:bg-gray-100">⬇️ Downloads</a>
+          <hr class="my-3" />
+        </nav>
+
+        <div class="mt-6 px-3">
+          <h4 class="text-sm text-white font-semibold mb-2">Abonnementen</h4>
+          <div class="space-y-3">
+            <div class="flex items-center gap-3">
+              <img src="acco.png" class="w-8 h-8 rounded-full" alt="Raffoxygames">
+              <span class="text-sm text-white">Raffoxygames</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <img src="daew.png" class="w-8 h-8 rounded-full" alt="Dawko">
+              <span class="text-sm text-white">Dawko</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <img src="cloudp.png" class="w-8 h-8 rounded-full" alt="CloudPlays">
+              <span class="text-sm text-white">CloudPlays</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <img src="ah.png" class="w-8 h-8 rounded-full" alt="ArrowHead">
+              <span class="text-sm text-white">ArrowHead</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <img src="Dripku.png" class="w-8 h-8 rounded-full" alt="Dripku">
+              <span class="text-sm text-white">Dripku</span>
+            </div>
+            <hr class="my-3" />
+          </div>
+        </div>
+      </aside>
+
+      <section class="flex-2 text-white">
+        <div class="mb-6">
+          <br>
+          <div class="grid grid-cols-1 sm:grid-cols-5 lg:grid-cols-12 gap-4">
+            <button class="rounded text-white bg-gray-800 font-bold w-24 h-5">Alles</button>
+            <button class="rounded text-white bg-gray-800 font-bold w-24 h-5">Muziek</button>
+            <button class="rounded text-white bg-gray-800 font-bold w-24 h-5">Games</button>
+            <button class="rounded text-white bg-gray-800 font-bold w-24 h-5">Mixen</button>
+            <button class="rounded text-white bg-gray-800 font-bold w-24 h-5">Podcast</button>
+            <button class="rounded text-white bg-gray-800 font-bold w-24 h-5">Live</button>
+            <button class="rounded text-white bg-gray-800 font-bold w-24 h-5">ASMR</button>
+            <button class="rounded text-white bg-gray-800 font-bold w-24 h-5">Minecraft</button>
+            <button class="rounded text-white bg-gray-800 font-bold w-24 h-5">Animatie</button>
+            <button class="rounded text-white bg-gray-800 font-bold w-24 h-5">Recent geüpload</button>
+            <button class="rounded text-white bg-gray-800 font-bold w-24 h-5">Bekeken</button>
+            <button class="rounded text-white bg-gray-800 font-bold w-24 h-5">Nieuw</button>
+          </div>
+                    <h2 class="text-xl font-semibold mb-4">Aanbevolen</h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                        <article class="bg-gray-900 rounded-lg overflow-hidden shadow-sm hover:shadow-md sm:col-span-1">
+
+                            <img src="dive.png" class="w-full h-60 object-contain bg-black" alt="thumb">
+                            <div>
+                                <h3 class="text-m font-semibold line-clamp-4 text-white">Helldivers 2 Super earth is
+                                    under attack! (All new content)</h3>
+                                <div class="flex items-center mt-4 gap-2 ">
+                                    <img src="cloudp.png" class="w-12 h-12 rounded-full" alt="chan">
+                                    <div class="text-ys text-gray-200">CloudPlays
+                                        <div class="text-xs text-gray-200"> 124k weergaven • 4 maanden geleden
+                                        </div>
+                                    </div>
+                                </div>
+                        </article>
+
+                        <article class="bg-gray-900 rounded-lg overflow-hidden shadow-sm hover:shadow-md sm:col-span-1">
+
+                            <img src="R4.png" class="w-full h-60 object-cover " alt="thumb">
+                            <div>
+                                <h3 class="text-m font-semibold line-clamp-4 text-white">Rank 4 hunts you down and
+                                    kidnaps you asmr (M4A) (Kidnapped) (Unwilling listener)</h3>
+                                <div class="flex items-center mt-4 gap-2 ">
+                                    <img src="acco.png" class="w-12 h-12 rounded-full" alt="chan">
+                                    <div class="text-ys text-gray-200">Raffoxygames
+                                        <div class="text-xs text-gray-200"> 14k weergaven • 1 uur geleden
+                                        </div>
+                                    </div>
+                                </div>
+                        </article>
+
+                        <article class="bg-gray-900 rounded-lg overflow-hidden shadow-sm hover:shadow-md sm:col-span-1">
+
+                            <img src="thumbdawk.png" class="w-full h-60 object-cover " alt="thumb">
+                            <div>
+                                <h3 class="text-m font-semibold line-clamp-4 text-white">Fnaf 2 movie trailer reaction!
+                                </h3>
+                                <div class="flex items-center mt-4 gap-2 ">
+                                    <img src="daew.png" class="w-12 h-12 rounded-full" alt="chan">
+                                    <div class="text-ys text-gray-200">Dawko
+                                        <div class="text-xs text-gray-200"> 604k weergaven • 4 dagen geleden
+                                        </div>
+                                    </div>
+                                </div>
+                        </article>
+
+                        <article class="bg-gray-900 rounded-lg overflow-hidden shadow-sm hover:shadow-md sm:col-span-1">
+
+                            <img src="helldivers2thumb.png" class="w-full h-60 object-cover " alt="thumb">
+                            <div>
+                                <h3 class="text-m font-semibold line-clamp-4 text-white">Helldivers 2 "Omens of tyranny"
+                                    Official trailer</h3>
+                                <div class="flex items-center mt-4 gap-2 ">
+                                    <img src="ah.png" class="w-12 h-12 rounded-full" alt="chan">
+                                    <div class="text-ys text-gray-200">ArrowHead
+                                        <div class="text-xs text-gray-200"> 1mil weergaven • 1 jaar geleden
+                                        </div>
+                                    </div>
+                                </div>
+                        </article>
+
+                        <article class="bg-gray-900 rounded-lg overflow-hidden shadow-sm hover:shadow-md sm:col-span-1">
+
+                            <img src="epp33thumb.png" class="w-full h-60 object-contain bg-black" alt="thumb">
+                            <div>
+                                <h3 class="text-m font-semibold line-clamp-4 text-white">World 1787 Episode 33 (FULL
+                                    EPISODE)</h3>
+                                <div class="flex items-center mt-4 gap-2 ">
+                                    <img src="acco.png" class="w-12 h-12 rounded-full" alt="chan">
+                                    <div class="text-ys text-gray-200">Raffoxygames
+                                        <div class="text-xs text-gray-200"> 5 mil weergaven • 1 minuut geleden
+                                        </div>
+                                    </div>
+                                </div>
+                        </article>
+
+                        <article class="bg-gray-900 rounded-lg overflow-hidden shadow-sm hover:shadow-md sm:col-span-1">
+
+                            <img src="mob.png" class="w-full h-60 object-contain bg-black" alt="thumb">
+                            <div>
+                                <h3 class="text-m font-semibold line-clamp-4 text-white">Playing on MobWar server</h3>
+                                <div class="flex items-center mt-4 gap-2 ">
+                                    <img src="acco.png" class="w-12 h-12 rounded-full" alt="chan">
+                                    <div class="text-ys text-gray-200">Raffoxygames
+                                        <div class="text-xs text-gray-200"> 2k weergaven • 1 dag geleden
+                                        </div>
+                                    </div>
+                                </div>
+                        </article>
+
+                        <article class="bg-gray-900 rounded-lg overflow-hidden shadow-sm hover:shadow-md sm:col-span-1">
+
+                            <img src="leak.png" class="w-full h-60 object-contain bg-black" alt="thumb">
+                            <div>
+                                <h3 class="text-m font-semibold line-clamp-4 text-white">Automaton War Strider leak
+                                </h3>
+                                <div class="flex items-center mt-4 gap-2 ">
+                                    <img src="Dripku.png" class="w-12 h-12 rounded-full" alt="chan">
+                                    <div class="text-ys text-gray-200">Dripku
+                                        <div class="text-xs text-gray-200"> 125k weergaven • 10 maanden geleden
+                                        </div>
+                                    </div>
+                                </div>
+                        </article>
+
+                        <article class="bg-gray-900 rounded-lg overflow-hidden shadow-sm hover:shadow-md sm:col-span-1">
+
+                            <img src="bat.png" class="w-full h-60 object-contain bg-black" alt="thumb">
+                            <div>
+                                <h3 class="text-m font-semibold line-clamp-4 text-white">World 1787 fight animation test
+                                </h3>
+                                <div class="flex items-center mt-4 gap-2 ">
+                                    <img src="acco.png" class="w-12 h-12 rounded-full" alt="chan">
+                                    <div class="text-ys text-gray-200">Raffoxygames
+                                        <div class="text-xs text-gray-200"> 1 mil weergaven • 2 maanden geleden
+                                        </div>
+                                    </div>
+                                </div>
+                        </article>
+                    </div>
+                </div>
+
+                <section class="mb-6">
+                    <h2 class="text-xl font-semibold mb-4 text-white">Nieuwste YouTube-posts</h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+
+                        <!-- youtuber post dingetjes -->
+                        <article class="bg-gray-800 rounded-lg shadow-sm hover:shadow-md p-4 flex flex-col gap-3">
+                            <div class="flex items-start gap-3">
+                                <img src="https://picsum.photos/seed/user1/40" class="w-10 h-10 rounded-full"
+                                    alt="user">
+                                <div class="flex-1">
+                                    <p class="text-white font-medium text-sm">DD Moments • 4 uur geleden</p>
+                                    <p class="text-gray-300 text-sm mt-1">Best Ore In Minecraft ?</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 mt-2">
+                                <button class="flex items-center gap-1 text-gray-300 hover:text-white">
+                                    👍 <span>26</span>
+                                </button>
+                                <button class="flex items-center gap-1 text-gray-300 hover:text-white">
+                                    👎
+                                </button>
+                                <button class="flex items-center gap-1 text-gray-300 hover:text-white ml-auto">
+                                    🔁
+                                </button>
+                                <button class="flex items-center gap-1 text-gray-300 hover:text-white">
+                                    💬 <span>5</span>
+                                </button>
+                                <button class="text-gray-300 hover:text-white">⋮</button>
+                            </div>
+                        </article>
+
+                        <article class="bg-gray-800 rounded-lg shadow-sm hover:shadow-md p-4 flex flex-col gap-3">
+                            <div class="flex items-start gap-3">
+                                <img src="cloudp.png" class="w-10 h-10 rounded-full" alt="user">
+                                <div class="flex-1">
+                                    <p class="text-white font-medium text-sm">CloudPlays • 2 uur geleden</p>
+                                    <p class="text-gray-300 text-sm mt-1">Best warbond in Helldivers 2?</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 mt-2">
+                                <button class="flex items-center gap-1 text-gray-300 hover:text-white">
+                                    👍 <span>102</span>
+                                </button>
+                                <button class="flex items-center gap-1 text-gray-300 hover:text-white">
+                                    👎
+                                </button>
+                                <button class="flex items-center gap-1 text-gray-300 hover:text-white ml-auto">
+                                    🔁
+                                </button>
+                                <button class="flex items-center gap-1 text-gray-300 hover:text-white">
+                                    💬 <span>14</span>
+                                </button>
+                                <button class="text-gray-300 hover:text-white">⋮</button>
+                            </div>
+                        </article>
+
+
+                        <article class="bg-gray-800 rounded-lg shadow-sm hover:shadow-md p-4 flex flex-col gap-3">
+                            <div class="flex items-start gap-3">
+                                <img src="acco.png" class="w-10 h-10 rounded-full" alt="user">
+                                <div class="flex-1">
+                                    <p class="text-white font-medium text-sm">Raffoxygames • 1 etmaal geleden</p>
+                                    <p class="text-gray-300 text-sm mt-1">Episode 33 when?</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 mt-2">
+                                <button class="flex items-center gap-1 text-gray-300 hover:text-white">
+                                    👍 <span>11.2k</span>
+                                </button>
+                                <button class="flex items-center gap-1 text-gray-300 hover:text-white">
+                                    👎
+                                </button>
+                                <button class="flex items-center gap-1 text-gray-300 hover:text-white ml-auto">
+                                    🔁
+                                </button>
+                                <button class="flex items-center gap-1 text-gray-300 hover:text-white">
+                                    💬 <span>174</span>
+                                </button>
+                                <button class="text-gray-300 hover:text-white">⋮</button>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+
+    <footer class="text-center text-sm text-gray-500 py-8">
+        @Raffoxygames.
+    </footer>
+
+    <script>
+        const accountButton = document.getElementById('accountButton');
+        const accountMenu = document.getElementById('accountMenu');
+        document.addEventListener('click', (e) => {
+            if (accountButton.contains(e.target)) {
+                accountMenu.classList.toggle('hidden');
+            } else if (!accountMenu.contains(e.target)) {
+                accountMenu.classList.add('hidden');
+            }
+        });
+    </script>
+</body>
+
+</html>
